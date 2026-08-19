@@ -1,4 +1,9 @@
-The sample data source is available in the example_data directory.
+# langchain-oci Samples
+
+## RAG Pipeline Application
+This sample application uses Oracle AI Database 26ai's Vector Search capabilities along with the OCI Generative AI service to provide relevant answers from the context provided.
+
+The sample data source (corpus) is available in the `example_data` directory.
 
 Here are the environment variables to be set:
 | Environment variable | Description | Default value |
