@@ -1,4 +1,4 @@
-# langchain-oci Samples
+# langchain-oracledb (js) samples
 
 ## RAG Pipeline Application
 This sample application uses Oracle AI Database 26ai's Vector Search capabilities along with the OCI Generative AI service to provide relevant answers from the context provided.
